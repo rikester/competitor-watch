@@ -1,0 +1,1 @@
+"""CompetitorWatch package."""

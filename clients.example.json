@@ -1,0 +1,16 @@
+{
+  "clients": [
+    {
+      "name": "Sample Agency Client",
+      "email": "client@example.com",
+      "webhook_url": "",
+      "active": false,
+      "targets": [
+        {
+          "competitor": "Acme SaaS",
+          "url": "https://example.com/pricing"
+        }
+      ]
+    }
+  ]
+}
